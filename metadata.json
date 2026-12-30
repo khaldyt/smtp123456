@@ -1,0 +1,6 @@
+{
+  "name": "Postbox",
+  "description": "Minimal self-hosted SMTP email receiving platform using local filesystem storage, domain verification, and a clean web inbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

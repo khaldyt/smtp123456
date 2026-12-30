@@ -1,0 +1,26 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 3000
+  },
+  "smtp": {
+    "host": "0.0.0.0",
+    "port": 25,
+    "hostname": "mail.example.com",
+    "banner": "Postbox SMTP Receiver",
+    "maxMessageSize": 26214400,
+    "maxClients": 50,
+    "socketTimeout": 60000,
+    "tls": {
+      "keyPath": "",
+      "certPath": ""
+    }
+  },
+  "dns": {
+    "verificationRecordPrefix": "_mailverify",
+    "mxPriority": 10
+  },
+  "storage": {
+    "directory": "./storage"
+  }
+}
